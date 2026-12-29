@@ -30,3 +30,11 @@
   .recommendation-modal-panel{width:100%;height:94vh;max-height:94vh;padding:28px 14px 14px}
   .recommendation-modal-panel h2{font-size:23px;margin-right:34px}
 }
+
+
+/* AEM internship details stay hidden until the visitor selects the photo. */
+.scope-block.is-collapsed{display:none}
+.scope-block:not(.is-collapsed){animation:scopeReveal .35s ease both}
+@keyframes scopeReveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.experience-image-trigger:focus-visible,.experience-photo-trigger:focus-visible,.inline-detail-link:focus-visible{outline:2px solid #82917a;outline-offset:4px}
+.inline-detail-link{border:0;background:none;padding:0;color:#344b34;text-decoration:underline;font-weight:700;cursor:pointer;font:inherit}

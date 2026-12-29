@@ -16,3 +16,20 @@ document.querySelectorAll('.recommendation-card-clickable').forEach(card=>{
     }
   });
 });
+
+
+// Reveal the internship job-scope section inline when either AEM photo or its link is selected.
+const internshipScope=document.getElementById('internship-scope');
+document.querySelectorAll('[data-scope-toggle]').forEach(trigger=>{
+  trigger.addEventListener('click',()=>{
+    if(!internshipScope)return;
+    const willOpen=internshipScope.classList.contains('is-collapsed');
+    internshipScope.classList.toggle('is-collapsed',!willOpen);
+    internshipScope.setAttribute('aria-hidden',String(!willOpen));
+    document.querySelectorAll('[data-scope-toggle]').forEach(button=>{
+      button.setAttribute('aria-expanded',String(willOpen));
+      button.setAttribute('aria-label',willOpen?'Hide AEM internship job scope':'Show AEM internship job scope');
+    });
+    if(willOpen) internshipScope.scrollIntoView({behavior:'smooth',block:'center'});
+  });
+});
