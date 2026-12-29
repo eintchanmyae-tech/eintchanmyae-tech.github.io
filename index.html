@@ -1,42 +1,76 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Eint Chan Myae | Engineering Portfolio</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Eint Chan Myae — Electrical & Electronic Engineering student specialising in Microelectronics at Republic Polytechnic, Singapore.">
+  <meta name="theme-color" content="#f7f7f4">
+  <title>Eint Chan Myae — Engineering Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<header class="topbar"><a class="brand" href="#home">ECM<span>.</span></a><nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></header>
+<body id="top">
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="Eint Chan Myae home">ECM<span>.</span></a>
+  <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav class="nav" aria-label="Main navigation">
+    <a href="#profile">Profile</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#recommendation">Recommendation</a><a class="nav-contact" href="#contact">Get in touch ↗</a>
+  </nav>
+</header>
 <main>
-<section class="hero" id="home"><div class="hero-copy"><p class="eyebrow">ELECTRICAL & ELECTRONIC ENGINEERING · MICROELECTRONICS</p><h1>Hi, I'm <em>Eint Chan Myae.</em></h1><p class="lead">I build, test and troubleshoot electronics — with a growing interest in semiconductor processes and microelectronics.</p><div class="actions"><a class="button" href="#projects">Explore my projects</a><a class="textlink" href="#contact">Get in touch ↗</a></div><p class="small-note">Diploma in Electrical & Electronic Engineering · Republic Polytechnic</p></div><div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="chip"><span>μ</span><small>MICRO<br>ELECTRONICS</small></div><i class="node n1"></i><i class="node n2"></i><i class="node n3"></i></div></section>
-<section class="section about" id="about"><div class="section-label">01 / ABOUT ME</div><div><h2>A hands-on learner, curious about how things work.</h2><p>I'm a Year 3 Diploma student in Electrical and Electronic Engineering (Microelectronics Track) at Republic Polytechnic. I enjoy turning circuit theory into working hardware through microcontroller programming, prototyping, PCB design and hands-on testing.</p><p>I've also gained practical industry exposure through cleanroom experience, semiconductor-related training and my internship at AEM Networks.</p></div><aside class="focus"><h3>Areas I explore</h3><ul><li>Embedded systems & microcontrollers</li><li>Electronics prototyping and PCB design</li><li>Testing, calibration and troubleshooting</li><li>Semiconductor processes and hybrid bonding</li></ul></aside></section>
-<section class="section projects" id="projects"><div class="section-label">02 / SELECTED PROJECTS</div><div class="section-heading"><h2>Things I've built<br>and tested.</h2><p>Selected academic projects with demonstration videos from my original portfolio.</p></div>
+  <section class="hero section-wrap">
+    <div class="hero-copy reveal">
+      <p class="eyebrow">ELECTRICAL &amp; ELECTRONIC ENGINEERING · MICROELECTRONICS</p>
+      <h1>Exploring electronics and semiconductor technology <em>through engineering.</em></h1>
+      <p class="intro">I’m Eint Chan Myae, an Electrical &amp; Electronic Engineering student specialising in Microelectronics at Republic Polytechnic, Singapore. My experience brings together embedded systems, circuit design, PCB development, electronics testing and semiconductor technology, supported by academic projects and industry exposure at AEM Singapore.</p>
+      <div class="hero-actions"><a class="button button-dark" href="#projects">View projects <span>↓</span></a><a class="text-link" href="#contact">Let’s connect ↗</a></div>
+      <div class="hero-meta"><span>REPUBLIC POLYTECHNIC</span><span>EXPECTED GRADUATION · 2027</span></div>
+    </div>
+    <figure class="hero-image reveal"><img src="assets/image1.png" alt="Hands-on testing work with TestPro equipment at AEM Singapore"><figcaption><span>TEST &amp; MEASUREMENT</span><span>AEM NETWORKS</span></figcaption></figure>
+  </section>
 
-<article class="project">
- <div class="project-head"><span class="project-index">01</span><div><h3>PIC18F4520 – Seven-Segment Student ID Display</h3><p>A GPIO project using the Explorer 8 PIC development board to display an eight-digit student ID sequentially, with Start and Clear switches.</p></div></div>
- <div class="media-grid"><div class="photo-pair"><img src="assets/pic-display-photo1.png" alt="PIC18F4520 – Seven-Segment Student ID Display project photo"><img src="assets/pic-display-photo2.png" alt="PIC18F4520 – Seven-Segment Student ID Display additional project photo"></div><div class="video-wrap"><div class="video-label">PROJECT DEMONSTRATION</div><video controls preload="metadata" playsinline><source src="assets/pic-display.mp4" type="video/mp4">Your browser does not support embedded video.</video></div></div>
-</article>
-<article class="project">
- <div class="project-head"><span class="project-index">02</span><div><h3>PIC18F4520 – Timer0 Interrupt and LCD</h3><p>A PICSimLab project using a Timer0 interrupt to control timed LCD messages and a lyric sequence, with PORTD LEDs toggling during the demonstration.</p></div></div>
- <div class="media-grid"><div class="photo-pair"><img src="assets/pic-timer-photo1.png" alt="PIC18F4520 – Timer0 Interrupt and LCD project photo"><img src="assets/pic-timer-photo2.png" alt="PIC18F4520 – Timer0 Interrupt and LCD additional project photo"></div><div class="video-wrap"><div class="video-label">PROJECT DEMONSTRATION</div><video controls preload="metadata" playsinline><source src="assets/pic-timer.mp4" type="video/mp4">Your browser does not support embedded video.</video></div></div>
-</article>
-<article class="project">
- <div class="project-head"><span class="project-index">03</span><div><h3>Arduino UNO R4 WiFi – Temperature and Humidity Monitor</h3><p>A DHT22 sensor reads temperature and humidity, an OLED displays live readings, and two DC fans switch on through an H-Bridge above a set temperature threshold.</p></div></div>
- <div class="media-grid"><div class="photo-pair"><img src="assets/arduino-monitor-photo1.png" alt="Arduino UNO R4 WiFi – Temperature and Humidity Monitor project photo"><img src="assets/arduino-monitor-photo2.png" alt="Arduino UNO R4 WiFi – Temperature and Humidity Monitor additional project photo"></div><div class="video-wrap"><div class="video-label">PROJECT DEMONSTRATION</div><video controls preload="metadata" playsinline><source src="assets/arduino-monitor.mp4" type="video/mp4">Your browser does not support embedded video.</video></div></div>
-</article>
-<article class="project">
- <div class="project-head"><span class="project-index">04</span><div><h3>Four-Wheel Robot – Circular Path Navigation</h3><p>Programmed a four-wheel robot to navigate two designated circles from Start to End, focusing on path accuracy and completion time.</p></div></div>
- <div class="media-grid"><div class="photo-pair"><img src="assets/robot-circle-photo1.png" alt="Four-Wheel Robot – Circular Path Navigation project photo"><img src="assets/robot-circle-photo2.png" alt="Four-Wheel Robot – Circular Path Navigation additional project photo"></div><div class="video-wrap"><div class="video-label">PROJECT DEMONSTRATION</div><video controls preload="metadata" playsinline><source src="assets/robot-circle.mp4" type="video/mp4">Your browser does not support embedded video.</video></div></div>
-</article>
-<article class="project">
- <div class="project-head"><span class="project-index">05</span><div><h3>Four-Wheel Robot – Line Following</h3><p>A four-wheel robot follows two parallel lines, each 1 metre long and 0.8 metres apart, and transitions from the first line to the second.</p></div></div>
- <div class="media-grid"><div class="photo-pair"><img src="assets/robot-line-photo1.png" alt="Four-Wheel Robot – Line Following project photo"><img src="assets/robot-line-photo2.jpeg" alt="Four-Wheel Robot – Line Following additional project photo"></div><div class="video-wrap"><div class="video-label">PROJECT DEMONSTRATION</div><video controls preload="metadata" playsinline><source src="assets/robot-line.mp4" type="video/mp4">Your browser does not support embedded video.</video></div></div>
-</article>
-<article class="project text-project"><div class="project-index">06</div><div><p class="eyebrow">ELECTRONICS PROTOTYPING</p><h3>Wire-Wrapping and Soldering</h3><p>Built prototype connections using wire-wrapping and soldering, checking each joint for neatness and quality.</p></div></article>
-<article class="project text-project"><div class="project-index">07</div><div><p class="eyebrow">PCB DESIGN AND ASSEMBLY</p><h3>Electronic Circuit Board Design and Assembly</h3><p>Worked from schematic symbols and PCB footprints through component placement, two-layer routing, Gerber outputs and soldered assembly.</p></div></article>
-</section>
-<section class="section experience" id="experience"><div class="section-label">03 / INDUSTRY & RESEARCH</div><div class="experience-grid"><article><p class="eyebrow">INDUSTRY IMMERSION</p><h2>AEM Singapore<br><em>Test & Measurement</em></h2><p>Supported day-to-day testing and measurement activities at AEM Networks Instrumentation, including cable testing, calibration support, fibre inspection and cleaning, firmware upgrades and troubleshooting.</p><p class="muted">Please make sure you have permission to publish any workplace photos, equipment details or confidential information before making the website public.</p></article><article><p class="eyebrow">SEMICONDUCTOR INDUSTRY EXPOSURE</p><h2>GlobalFoundries<br><em>Cleanroom Experience</em></h2><p>Participated in the Joint Polytechnic Industrial Holiday Programme in 2025, gaining exposure to semiconductor manufacturing environments and the importance of cleanroom procedures.</p></article></div><div class="fyp"><p class="eyebrow">UPCOMING FINAL YEAR PROJECT · PLANNED FOR 2027</p><h2>Plasma Treatments for Improvement of Hybrid Bonding Strength and Reliability</h2><p>Proposed comparison of N₂, O₂ and Ar plasma treatments against an untreated control on TEOS oxide bonding surfaces, investigating surface roughness, chemical composition, wettability, bonding strength and reliability.</p><div class="tags"><span>AFM</span><span>XPS</span><span>Contact angle</span><span>Hybrid bonding</span></div></div></section>
-<section class="section skills" id="skills"><div class="section-label">04 / TECHNICAL SKILLS</div><h2>Tools, techniques<br>and foundations.</h2><div class="skill-grid"><div><h3>Programming & embedded</h3><p>PIC18F4520 · Arduino UNO R4 WiFi · GPIO · Timer0 · Sensor interfacing</p></div><div><h3>Prototyping</h3><p>Soldering · Wire-wrapping · Circuit assembly · H-Bridge motor control</p></div><div><h3>PCB design</h3><p>Schematic and footprint design · Two-layer routing · Gerber outputs</p></div><div><h3>Testing & measurement</h3><p>Fibre, copper, coaxial and harness cable testing · Calibration · Troubleshooting</p></div></div></section>
-<section class="contact" id="contact"><p class="eyebrow">05 / GET IN TOUCH</p><h2>Let's connect.</h2><p>Thank you for taking the time to explore my engineering portfolio.</p><a class="button" href="mailto:ee1211680@gmail.com">Email me ↗</a><p class="email">ee1211680@gmail.com</p></section>
-</main><footer><span>© 2026 Eint Chan Myae</span><span>Engineering Portfolio · Republic Polytechnic</span></footer>
+  <section class="profile section-wrap section-block" id="profile">
+    <div class="section-heading reveal"><p class="eyebrow">01 / PROFILE</p><h2>Engineering knowledge brought to practical applications.</h2></div>
+    <div class="profile-content reveal"><p class="lead">Through academic projects and industry experience, I have developed practical skills in designing, assembling and testing electronic systems. Exposure to electronics testing, instrumentation and semiconductor cleanroom operations has broadened my understanding of engineering applications.</p>
+      <div class="skill-grid">
+        <article><span class="number">01</span><h3>Electronics design &amp; embedded systems</h3><p>PIC18F4520 programming, Arduino-based systems, circuit design, PCB development, soldering and prototyping.</p></article>
+        <article><span class="number">02</span><h3>Semiconductor technology &amp; IC design</h3><p>IC design and layout, circuit simulation, semiconductor fabrication processes, cleanroom exposure and failure analysis.</p></article>
+        <article><span class="number">03</span><h3>Testing, measurement &amp; troubleshooting</h3><p>Fibre-optic and cable testing, equipment calibration, microscopy, thin-film measurement, X-ray analysis and technical problem-solving.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects section-block" id="projects">
+    <div class="section-wrap"><div class="section-heading reveal"><p class="eyebrow">02 / SELECTED PROJECTS</p><h2>Building and testing ideas through hands-on projects.</h2><p class="section-note">A selection of academic work completed at Republic Polytechnic.</p></div>
+      <div class="project-grid">
+        <article class="project-card reveal"><div class="project-image"><img src="assets/image2.png" alt="Four-wheel Arduino robot car following a marked path"></div><div class="project-info"><p class="eyebrow">EMBEDDED SYSTEMS</p><h3>Arduino-powered robot car</h3><p>An Arduino-powered four-wheel robot car designed to demonstrate autonomous movement, line following and 8-shaped circular-path navigation.</p><div class="tags"><span>Arduino</span><span>Line following</span><span>Navigation</span></div><button class="project-open" data-project="robot">Explore project ↗</button></div></article>
+        <article class="project-card reveal"><div class="project-image portrait"><img src="assets/image3.png" alt="PIC18F4520 microcontroller and seven-segment display circuit"></div><div class="project-info"><p class="eyebrow">MICROCONTROLLER PROGRAMMING</p><h3>PIC18F4520 seven-segment display</h3><p>A microcontroller-based project using the PIC18F4520 and Explorer 8 development board to display an eight-digit student ID.</p><div class="tags"><span>PIC18F4520</span><span>GPIO</span><span>Seven-segment</span></div><button class="project-open" data-project="pic">Explore project ↗</button></div></article>
+        <article class="project-card reveal"><div class="project-image portrait"><img src="assets/image4.png" alt="Arduino temperature and humidity monitoring system with fans"></div><div class="project-info"><p class="eyebrow">SENSORS &amp; CONTROL</p><h3>Temperature and humidity monitoring</h3><p>An Arduino UNO R4 WiFi system using a DHT22 sensor, OLED display and H-bridge motor driver to control two cooling fans.</p><div class="tags"><span>Arduino</span><span>DHT22</span><span>OLED</span><span>Fan control</span></div><button class="project-open" data-project="monitor">Explore project ↗</button></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="experience section-wrap section-block" id="experience">
+    <div class="section-heading reveal"><p class="eyebrow">03 / INDUSTRY EXPERIENCE</p><h2>Learning from real engineering environments.</h2></div>
+    <div class="experience-layout reveal"><div class="experience-image"><img src="assets/image5.png" alt="TestPro equipment used for cable testing at AEM Networks"></div><div class="experience-copy"><p class="eyebrow">AEM SINGAPORE · ENGINEERING INTERN</p><h3>Test &amp; Measurement</h3><p>Gained hands-on industry experience in electronic testing, instrumentation and quality assurance. Developed practical skills in cable testing, fibre-optic inspection, PCB testing, equipment calibration, firmware upgrades and troubleshooting, while strengthening problem-solving, analytical and teamwork skills.</p><ul><li>Performed fibre-optic and copper cable testing using specialised test equipment.</li><li>Assisted with equipment calibration and verification.</li><li>Conducted fibre-optic connector inspection and cleaning.</li><li>Assisted with firmware updates, maintenance and troubleshooting.</li><li>Recorded and reviewed test data to support quality checks.</li></ul><div class="tags"><span>Electronic testing</span><span>Optical fibre</span><span>Calibration</span><span>Troubleshooting</span></div></div></div>
+  </section>
+
+  <section class="more-experience section-block"><div class="section-wrap"><div class="section-heading reveal"><p class="eyebrow">04 / PRACTICAL SKILLS</p><h2>More engineering experience.</h2><p class="section-note">Practical skills and technical foundations developed through coursework and laboratory sessions.</p></div>
+    <div class="more-grid">
+      <article class="reveal"><h3>Electronics prototyping</h3><p>Soldering · Wire-wrapping · Circuit assembly</p></article>
+      <article class="reveal"><h3>PCB design &amp; assembly</h3><p>Schematic design · PCB layout and routing · PCB assembly</p></article>
+      <article class="reveal"><h3>Engineering tools &amp; software</h3><p>PICSimLab · DesignSpark PCB · Tinkercad · Cadence</p></article>
+      <article class="reveal"><h3>Testing &amp; failure analysis</h3><p>Circuit testing · Fault identification · Troubleshooting</p></article>
+      <article class="reveal"><h3>Cleanroom &amp; wafer fabrication</h3><p>Cleanroom practices and safety · Wafer preparation and cleaning · Photolithography · Thin-film processing</p></article>
+    </div>
+  </div></section>
+
+  <section class="recommendation section-wrap section-block" id="recommendation"><div class="section-heading reveal"><p class="eyebrow">05 / RECOMMENDATION</p><h2>Words from someone who has worked with me.</h2></div><div class="quote-card reveal"><p class="quote-date">10 DECEMBER 2026 · AEM NETWORKS</p><blockquote>“She demonstrated a positive attitude, willingness to learn and a strong sense of responsibility.”</blockquote><p>Ms. Nway Yu Khine supervised my internship at AEM Networks and highlighted my willingness to learn, responsibility, teamwork and ability to work independently. She also recognised my practical experience in cable testing, equipment calibration and technical troubleshooting.</p><div class="quote-author"><strong>Ms. Nway Yu Khine</strong><span>Staff Engineer · AEM Networks Pte. Ltd.</span></div></div></section>
+
+  <section class="contact section-block" id="contact"><div class="section-wrap contact-inner reveal"><p class="eyebrow">06 / CONTACT</p><h2>Let’s discuss engineering work that moves forward.</h2><p>For opportunities in Electrical &amp; Electronic Engineering, Microelectronics and Semiconductor Technology, feel free to get in touch.</p><div class="contact-links"><a href="mailto:eint6824@gmail.com">eint6824@gmail.com ↗</a><a href="tel:+6596515666">+65 9651 5666</a><a href="https://www.linkedin.com/in/eint-chan-myae-a62b9830a/" target="_blank" rel="noopener">LinkedIn profile ↗</a></div><a class="back-top" href="#top">Back to top ↑</a></div></section>
+</main>
+<footer><span>© 2026 EINT CHAN MYAE</span><span>ELECTRICAL &amp; ELECTRONIC ENGINEERING · MICROELECTRONICS</span></footer>
+
+<dialog class="project-modal" id="projectModal"><button class="modal-close" aria-label="Close project details">×</button><div id="modalContent"></div></dialog>
+<script src="script.js"></script>
 </body></html>

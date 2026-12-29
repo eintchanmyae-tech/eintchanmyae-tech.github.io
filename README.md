@@ -1,23 +1,22 @@
-EINT CHAN MYAE — ENGINEERING PORTFOLIO WEBSITE
+# Eint Chan Myae — Engineering Portfolio Website
 
-CONTENTS
-- index.html: website content
-- style.css: layout and design
-- assets/: project photos and five embedded MP4 demonstrations
+A responsive personal engineering portfolio built from the supplied PowerPoint. It includes a mobile navigation menu, smooth section links, scroll-reveal animations, interactive project detail popups and original MP4 project videos.
 
-PUBLISH WITH GITHUB PAGES
-1. Create a GitHub repository named USERNAME.github.io (replace USERNAME with your GitHub username).
-2. Set the repository to Public.
-3. Upload index.html and style.css to the repository's top/root level.
-4. Upload the entire assets folder (keep its name and contents).
-5. Commit the upload.
-6. Open repository Settings > Pages.
-7. Under Build and deployment, choose Deploy from a branch.
-8. Select main and /(root), then Save.
-9. Visit https://USERNAME.github.io after GitHub Pages finishes publishing.
+## Files
+- `index.html` — website content and structure
+- `style.css` — layout, responsive styling and animations
+- `script.js` — mobile menu, reveal effects and project popups
+- `assets/` — images and original MP4 videos extracted from the PowerPoint
 
-IMPORTANT
-- Do not upload the original PowerPoint as the website. The extracted videos and selected project images are already placed in assets/.
-- Keep the folder structure exactly as supplied. The HTML uses paths such as assets/pic-display.mp4.
-- Before making the site public, review workplace photos and details from AEM. Publish them only if you have permission.
-- The videos are embedded as local MP4 files and can be played using the controls on each project section.
+## Publish with GitHub Pages
+1. Download and extract this ZIP file.
+2. Open your repository: `https://github.com/eintchanmyae-tech/eintchanmyae.github.io`
+3. Upload the contents inside the extracted `eint_portfolio_website` folder (not the outer folder) into the repository root. Keep the `assets` folder intact.
+4. Commit the changes to the `main` branch.
+5. Wait for GitHub Pages to deploy, then open `https://eintchanmyae-tech.github.io/`.
+
+## Video quality
+The three MP4 files are copied directly from the supplied PowerPoint without re-encoding or resizing. The site uses `object-fit: contain` for playback and does not stretch the video to fill the frame. Playback quality is limited by the resolution of the original embedded video and the viewer's connection/device.
+
+## Before publishing
+Check that you are comfortable making the AEM workplace photos and contact details public. The recommendation section quotes the supplied recommendation text but does not publish the signed letter or the supervisor's private contact details.
