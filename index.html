@@ -71,10 +71,10 @@
       <div class="section-kicker">03 / INDUSTRY EXPERIENCE</div>
       <div class="experience-layout">
         <div><p class="eyebrow">AEM SINGAPORE</p><h2>Engineering Intern<br><span>Test &amp; Measurement</span></h2><p class="experience-intro">Gained hands-on industry experience in electronic testing, instrumentation and quality assurance. Developed practical skills in cable testing, fibre-optic inspection, PCB testing, equipment calibration, firmware upgrades and troubleshooting, while strengthening problem-solving, analytical and teamwork skills.</p></div>
-        <img class="experience-image" src="assets/aem-testing.png" alt="TestPro equipment and cable testing setup at AEM Networks">
+        <button class="experience-image-trigger" data-modal="internship-modal" aria-label="View AEM internship job scope"><img class="experience-image" src="assets/aem-testing.png" alt="TestPro equipment and cable testing setup at AEM Networks"><span class="image-open">↗</span></button>
       </div>
       <div class="scope-block"><div><span class="eyebrow">INTERNSHIP JOB SCOPE</span><h3>Supporting reliable testing and measurement.</h3></div><ul class="scope-list"><li>Performed fibre-optic and copper cable testing using specialised test equipment.</li><li>Assisted with equipment calibration and verification to support accurate testing.</li><li>Conducted fibre-optic connector inspection and cleaning.</li><li>Assisted with firmware updates and equipment maintenance.</li><li>Supported daily testing activities and troubleshooting of technical issues.</li><li>Recorded and reviewed test data to support testing and quality checks.</li></ul></div>
-      <div class="experience-photo-row"><img src="assets/aem-internship.png" alt="AEM internship test equipment"><p>Hands-on exposure to electronic test equipment, instrumentation and daily testing activities.</p></div>
+      <div class="experience-photo-row"><button class="experience-photo-trigger" data-modal="internship-modal" aria-label="View AEM internship job scope"><img src="assets/aem-internship.png" alt="AEM internship test equipment"><span class="image-open">↗</span></button><p>Hands-on exposure to electronic test equipment, instrumentation and daily testing activities. <button class="inline-detail-link" data-modal="internship-modal">View internship job scope ↗</button></p></div>
     </section>
 
     <section class="more-section">
@@ -92,11 +92,11 @@
 
     <section class="section-wrap recommendations-section" id="recommendations">
       <div class="section-kicker">05 / RECOMMENDATIONS</div><div class="section-heading"><h2>Words from people who have worked with me.</h2><p>Professional recommendation from AEM Networks.</p></div>
-      <article class="recommendation-card">
+      <article class="recommendation-card recommendation-card-clickable" data-modal="recommendation-modal" role="button" tabindex="0" aria-label="Open signed AEM recommendation letter">
         <div class="recommendation-top"><span class="eyebrow">10 DECEMBER 2026</span><span class="quote-mark">“</span></div>
         <blockquote>She demonstrated a positive attitude, willingness to learn and a strong sense of responsibility.</blockquote>
         <p>Ms. Nway Yu Khine supervised Eint Chan Myae during her internship at AEM Networks and highlighted her positive attitude, willingness to learn, sense of responsibility, teamwork and ability to work independently. She also recognised her practical experience in cable testing, equipment calibration and technical troubleshooting.</p>
-        <div class="recommender"><div><strong>Ms. Nway Yu Khine</strong><span>Staff Engineer · AEM Networks Pte. Ltd.</span></div><a class="button button-outline" href="assets/Recommendation%20Letter_AEM.pdf" target="_blank" rel="noopener">View full signed letter ↗</a></div>
+        <div class="recommender"><div><strong>Ms. Nway Yu Khine</strong><span>Staff Engineer · AEM Networks Pte. Ltd.</span></div><button class="button button-outline recommendation-open-button" type="button" data-modal="recommendation-modal">View full signed letter ↗</button></div>
       </article>
     </section>
 
@@ -109,6 +109,22 @@
   </main>
   <footer class="site-footer"><a class="brand" href="#top">ECM<span>.</span></a><span>© EINT CHAN MYAE</span><a href="#top">Back to top ↑</a></footer>
 
+
+
+  <div class="modal recommendation-modal" id="recommendation-modal" aria-hidden="true">
+    <div class="modal-panel recommendation-modal-panel">
+      <button class="modal-close" aria-label="Close recommendation letter">×</button>
+      <p class="eyebrow">AEM NETWORKS / SIGNED RECOMMENDATION LETTER</p>
+      <h2>Recommendation Letter — Ms. Nway Yu Khine</h2>
+      <div class="recommendation-pdf-frame">
+        <iframe src="assets/Recommendation%20Letter_AEM.pdf#toolbar=1&navpanes=0&view=FitH"
+          title="Signed AEM recommendation letter" loading="lazy"></iframe>
+      </div>
+      <p class="pdf-fallback">If the letter does not appear in the preview, <a href="assets/Recommendation%20Letter_AEM.pdf" target="_blank" rel="noopener">open the PDF in a new tab ↗</a>.</p>
+    </div>
+  </div>
+
+  <div class="modal" id="internship-modal" aria-hidden="true"><div class="modal-panel"><button class="modal-close" aria-label="Close">×</button><p class="eyebrow">AEM NETWORKS / INTERNSHIP EXPERIENCE</p><h2>Internship job scope</h2><img src="assets/aem-testing.png" alt="TestPro equipment and cable testing setup at AEM Networks"><p>Key responsibilities during the Test &amp; Measurement internship.</p><h3>Key responsibilities</h3><ul><li>Performed fibre-optic and copper cable testing using specialised test equipment.</li><li>Assisted with equipment calibration and verification to support accurate testing.</li><li>Conducted fibre-optic connector inspection and cleaning.</li><li>Assisted with firmware updates and equipment maintenance.</li><li>Supported daily testing activities and troubleshooting of technical issues.</li><li>Recorded and reviewed test data to support testing and quality checks.</li></ul></div></div>
   <div class="modal" id="robot-modal" aria-hidden="true"><div class="modal-panel"><button class="modal-close" aria-label="Close">×</button><p class="eyebrow">REPUBLIC POLYTECHNIC / PROJECT 01</p><h2>Arduino-powered robot car</h2><img src="assets/robot-car.png" alt="Arduino robot car"><p>An Arduino-powered four-wheel robot car designed to demonstrate autonomous movement and 8-shaped circular-path navigation.</p><h3>Project scope</h3><ul><li>Assembled and developed a four-wheel robot car using an Arduino microcontroller.</li><li>Programmed the robot to follow a designated path using line-following functionality.</li><li>Implemented circular-path navigation through Arduino programming.</li><li>Tested the robot's movement and adjusted the program to improve its navigation.</li></ul><video controls preload="metadata" src="assets/robot-car-demo.mp4"></video></div></div>
   <div class="modal" id="pic-modal" aria-hidden="true"><div class="modal-panel"><button class="modal-close" aria-label="Close">×</button><p class="eyebrow">REPUBLIC POLYTECHNIC / PROJECT 02</p><h2>PIC18F4520 seven-segment student ID display</h2><img src="assets/pic18f4520.png" alt="PIC18F4520 board"><p>A microcontroller-based project using the PIC18F4520 and an Explorer 8 development board to display an eight-digit student ID on a seven-segment display.</p><h3>Project scope</h3><ul><li>Programmed the PIC18F4520 microcontroller to control the seven-segment display.</li><li>Configured GPIO pins to send signals to the display.</li><li>Implemented the display sequence to show the eight-digit student ID.</li><li>Tested and troubleshot the circuit to ensure the digits displayed correctly.</li></ul><video controls preload="metadata" src="assets/pic-display-demo.mp4"></video></div></div>
   <div class="modal" id="temp-modal" aria-hidden="true"><div class="modal-panel"><button class="modal-close" aria-label="Close">×</button><p class="eyebrow">REPUBLIC POLYTECHNIC / PROJECT 03</p><h2>Arduino-based temperature and humidity monitoring system</h2><img src="assets/temperature-humidity.png" alt="Temperature and humidity project"><p>An Arduino-based monitoring system designed to measure temperature and humidity using a DHT22 sensor, display real-time readings on an OLED screen and control two cooling fans through an H-bridge motor driver.</p><h3>Project scope</h3><ul><li>Programmed the Arduino UNO R4 WiFi to read temperature and humidity data from the DHT22 sensor.</li><li>Integrated an OLED display to show real-time environmental readings.</li><li>Connected an H-bridge motor driver to control two cooling fans.</li><li>Assembled and tested the system to verify sensor readings, display output and fan operation.</li></ul><video controls preload="metadata" src="assets/temperature-system-demo.mp4"></video></div></div>
