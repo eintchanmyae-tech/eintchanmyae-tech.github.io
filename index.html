@@ -23,22 +23,10 @@
 @media(max-width:460px){.wrap{width:calc(100% - 30px)}.navlinks a:nth-child(2){display:none}.award{grid-template-columns:1fr}.award img{height:160px}.modal{padding:10px}.modal-panel{padding:24px 18px}.modal-panel h2{margin-right:30px}}
 
 
-
-.fyp-details-accordion{margin:0}
-.fyp-details-accordion>summary{list-style:none;display:inline-block;cursor:pointer;color:var(--blue);font:700 .93rem var(--sans);padding:0}
-.fyp-details-accordion>summary::-webkit-details-marker{display:none}
-.fyp-details-accordion>summary::after{content:' ▼';font-size:.85em}
-.fyp-details-accordion[open]>summary::after{content:' ▲'}
-.fyp-details-accordion[open]>.fyp-experimental-work{margin-top:22px}
-
 .fyp-experimental-work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;padding:28px;background:#edf3f8;border:1px solid var(--line);border-top:0}
 .fyp-experimental-work[hidden]{display:none}
 .fyp-experiment-card{min-width:0;background:#fff;border:1px solid var(--line);padding:22px;display:flex;flex-direction:column;align-items:flex-start}
-.fyp-experiment-card img{display:block;width:100%;height:250px;object-fit:cover;background:#e5ebf0;margin-bottom:18px}
-
-.fyp-experiment-card{min-height:100%;justify-content:flex-start}
-.fyp-experiment-copy{width:100%}
-
+.fyp-experiment-card img{width:100%;height:250px;object-fit:cover;background:#e5ebf0;margin-bottom:18px}
 .fyp-experiment-copy h3{font-size:clamp(1.3rem,2.2vw,1.8rem);line-height:1.2;margin:8px 0 10px}
 .fyp-experiment-copy p{font:1.02rem/1.6 var(--serif);color:#4b5968;margin:0}
 .fyp-experiment-card .tags{margin-bottom:14px}
@@ -53,9 +41,6 @@
 .more-project-group li{padding-left:4px;margin:5px 0}
 @media(max-width:760px){.more-project-experience{grid-template-columns:1fr;gap:24px;padding:32px 0 12px}.more-project-columns{grid-template-columns:1fr;gap:24px}}
 
-
-@media(max-width:760px){.static-project{grid-template-columns:1fr}.static-project img{height:auto;max-height:330px;object-fit:contain}}
-
 </style>
 </head>
 <body>
@@ -68,10 +53,11 @@
 <article class="project"><img class="project-image" src="assets/pic18-project.png" alt="PIC18F4520 seven-segment student ID display project"><div class="project-copy"><div class="school">REPUBLIC POLYTECHNIC</div><h3>PIC18F4520 Seven-Segment Student ID Display</h3><p>A microcontroller-based project using the PIC18F4520 and an Explorer 8 development board to display an eight-digit student ID on a seven-segment display.</p><div class="tags"><span class="tag">PIC18F4520</span><span class="tag">GPIO Programming</span><span class="tag">Seven-Segment Display</span></div><button class="text-link" data-detail="pic">View project details & experimental work ▶</button></div></article>
 <article class="project"><img class="project-image" src="assets/temperature-humidity.png" alt="Arduino temperature and humidity monitoring prototype"><div class="project-copy"><div class="school">REPUBLIC POLYTECHNIC</div><h3>Arduino-Based Temperature and Humidity Monitoring System</h3><p>An Arduino-based monitoring system designed to measure temperature and humidity using a DHT22 sensor, display real-time readings on an OLED screen and control two cooling fans through an H-bridge motor driver.</p><div class="tags"><span class="tag">Arduino Programming</span><span class="tag">DHT22 Sensor Integration</span><span class="tag">OLED Display</span><span class="tag">Fan Control</span></div><button class="text-link" data-detail="temperature">View project details & experimental work ▶</button></div></article>
 <article class="project"><img class="project-image" src="assets/aem-testing.png" alt="AEM Networks test and measurement equipment"><div class="project-copy"><div class="school">AEM SINGAPORE · ENGINEERING INTERN – TEST & MEASUREMENT</div><h3>Test & Measurement Internship</h3><p>Gained hands-on industry experience in electronic testing, instrumentation and quality assurance. Developed practical skills in cable testing, fibre-optic inspection, PCB testing, equipment calibration, firmware upgrades and troubleshooting, while strengthening problem-solving, analytical and teamwork skills.</p><div class="tags"><span class="tag">Electronic Testing</span><span class="tag">Optical Fibre Testing</span><span class="tag">Equipment Calibration</span><span class="tag">Troubleshooting</span></div><button class="text-link" data-detail="aem">View internship details & job scope ▶</button></div></article>
-<article class="static-project"><img src="assets/teos-wafer.png" alt="TEOS oxide wafer sample prepared for plasma treatment"><div><div class="school">ONGOING INDUSTRY-RELATED PROJECT · A*STAR – IME</div><h3>Plasma Treatments for Improvement of Hybrid Bonding Strength and Reliability</h3><p>An ongoing industry-related research project in collaboration with A*STAR – Institute of Microelectronics (IME), investigating the effects of Argon (Ar), Nitrogen (N₂) and Nitrous Oxide (N₂O) plasma treatments on TEOS oxide bonding surfaces. The project involves plasma surface treatment and experimental characterisation using contact angle measurements, Atomic Force Microscopy (AFM), Scanning Electron Microscopy (SEM) and Energy-Dispersive X-ray Spectroscopy (EDX) to evaluate surface wettability, roughness, morphology and elemental composition, with the aim of identifying suitable treatment conditions for improved semiconductor hybrid bonding.</p><div class="tags"><span class="tag">Plasma Surface Treatment</span><span class="tag">Hybrid Bonding Research</span><span class="tag">A*STAR – IME</span></div><div class="fyp-details"><details class="fyp-details-accordion"><summary class="text-link">View project details &amp; experimental work</summary><div class="fyp-experimental-work" id="fyp-experimental-work">
-  <article class="fyp-experiment-card"><img src="assets/afm-topography.png" alt="AFM 3D surface topography measurement"><div class="fyp-experiment-copy"><div class="school">ATOMIC FORCE MICROSCOPY (AFM)</div><h3>AFM Surface Characterisation</h3><p>AFM surface characterisation conducted to investigate the nanoscale topography and roughness of TEOS oxide samples following plasma treatment.</p><div class="tags"><span class="tag">AFM Measurement</span><span class="tag">3D Surface Topography</span><span class="tag">Surface Roughness</span></div></div></article>
-  <article class="fyp-experiment-card"><img src="assets/contact-angle.png" alt="Contact angle measurement of TEOS oxide surface"><div class="fyp-experiment-copy"><div class="school">CONTACT ANGLE MEASUREMENT</div><h3>Surface Wettability Analysis</h3><p>Contact angle measurements conducted to evaluate the surface wettability and hydrophilicity of TEOS oxide samples before and after plasma treatment.</p><div class="tags"><span class="tag">Contact Angle</span><span class="tag">Wettability</span><span class="tag">Hydrophilicity</span></div></div></article>
-</div></details></div></article>
+<article class="static-project"><img src="assets/teos-wafer.png" alt="TEOS oxide wafer sample prepared for plasma treatment"><div><div class="school">ONGOING INDUSTRY-RELATED PROJECT · A*STAR – IME</div><h3>Plasma Treatments for Improvement of Hybrid Bonding Strength and Reliability</h3><p>An ongoing industry-related research project in collaboration with A*STAR – Institute of Microelectronics (IME), investigating the effects of Argon (Ar), Nitrogen (N₂) and Nitrous Oxide (N₂O) plasma treatments on TEOS oxide bonding surfaces. The project involves plasma surface treatment and experimental characterisation using contact angle measurements, Atomic Force Microscopy (AFM), Scanning Electron Microscopy (SEM) and Energy-Dispersive X-ray Spectroscopy (EDX) to evaluate surface wettability, roughness, morphology and elemental composition, with the aim of identifying suitable treatment conditions for improved semiconductor hybrid bonding.</p><div class="tags"><span class="tag">Plasma Surface Treatment</span><span class="tag">Hybrid Bonding Research</span><span class="tag">A*STAR – IME</span></div><button class="text-link" id="toggle-fyp-details" type="button" aria-expanded="false" aria-controls="fyp-experimental-work">View project details &amp; experimental work ▼</button></div></article>
+<div class="fyp-experimental-work" id="fyp-experimental-work" hidden>
+  <article class="fyp-experiment-card"><img src="assets/afm-topography.png" alt="AFM 3D surface topography image"><div class="fyp-experiment-copy"><div class="school">ATOMIC FORCE MICROSCOPY (AFM)</div><h3>AFM Surface Characterisation</h3><p>AFM surface characterisation conducted to investigate the nanoscale topography and roughness of TEOS oxide samples following plasma treatment.</p><div class="tags"><span class="tag">AFM Measurement</span><span class="tag">3D Surface Topography</span><span class="tag">Surface Roughness</span></div><button class="text-link" data-detail="afm">View experimental bullet points ▶</button></div></article>
+  <article class="fyp-experiment-card"><img src="assets/contact-angle.png" alt="Contact angle measurement software and droplet profile"><div class="fyp-experiment-copy"><div class="school">CONTACT ANGLE MEASUREMENT</div><h3>Surface Wettability Analysis</h3><p>Contact angle measurements conducted to evaluate the surface wettability and hydrophilicity of TEOS oxide samples before and after plasma treatment.</p><div class="tags"><span class="tag">Contact Angle</span><span class="tag">Wettability</span><span class="tag">Hydrophilicity</span></div><button class="text-link" data-detail="contact">View experimental bullet points ▶</button></div></article>
+</div>
 <section class="more-project-experience" aria-labelledby="more-projects-title">
 <div class="more-project-intro"><div class="school">MORE PROJECT EXPERIENCE</div><h3 id="more-projects-title">Engineering projects across <em>education and industry.</em></h3></div>
 <div class="more-project-columns">
@@ -129,6 +115,14 @@ if(d.video){html+=`<h3>PROJECT DEMONSTRATION</h3><div class="video-wrap"><video 
 if(key==='afm')html+=`<div class="modal-note">AFM measures nanoscale surface topography and height variation. It is used to examine surface roughness (Ra and Rq), peaks, valleys and morphology across untreated and plasma-treated samples.</div>`;
 showModal(html);}
 document.querySelectorAll('[data-detail]').forEach(b=>b.addEventListener('click',()=>openDetail(b.dataset.detail)));
+const fypToggle=document.getElementById('toggle-fyp-details');
+const fypExperimentalWork=document.getElementById('fyp-experimental-work');
+fypToggle.addEventListener('click',()=>{
+  const expanded=fypToggle.getAttribute('aria-expanded')==='true';
+  fypToggle.setAttribute('aria-expanded',String(!expanded));
+  fypExperimentalWork.hidden=expanded;
+  fypToggle.textContent=expanded?'View project details & experimental work ▼':'Hide project details & experimental work ▲';
+});
 
 const documents={
 recommendation:{title:'AEM Networks – Letter of Recommendation',type:'pdf',src:'assets/recommendation-letter.pdf'},

@@ -1,11 +1,17 @@
-Portfolio update — FYP image placement
+EINT CHAN MYAE – GITHUB PORTFOLIO (UPDATED 2027)
 
-- The TEOS wafer image is beside the main ongoing Hybrid Bonding FYP description.
-- Clicking "View project details & experimental work" reveals the AFM and Contact Angle cards.
-- The AFM card includes its AFM topography photo.
-- The Contact Angle card includes its contact-angle measurement photo.
-- Removed the separate experimental bullet-point/detail links and their extra reveal action.
-- The cards show their images, descriptions and technical tags only.
+UPLOAD INSTRUCTIONS
+1. Extract this ZIP file.
+2. Open your GitHub repository: https://github.com/eintchanmyae-tech/eintchanmyae-tech.github.io
+3. Upload index.html and the entire assets folder to the ROOT of the repository.
+4. Replace the existing index.html and merge/replace the assets folder contents when prompted.
+5. Commit the changes and wait for GitHub Pages to deploy.
+6. Open https://eintchanmyae-tech.github.io/ and hard-refresh with Ctrl + Shift + R.
 
-Publish by extracting this ZIP and uploading/replacing all website files at the root of
-eintchanmyae-tech/eintchanmyae-tech.github.io, then commit to main.
+IMPORTANT
+- Keep index.html and assets at the same root level.
+- Do not upload the outer folder as a nested folder.
+- The assets folder contains all project images, certificates, the refreshed recommendation-letter preview, the full recommendation-letter PDF, and the project demonstration videos.
+- Project details open in pop-ups; demonstration videos remain available inside the relevant project pop-ups.
+- The More Project Experience section uses bullet points grouped by Republic Polytechnic and AEM Networks.
+- The recommendation preview is generated from the latest uploaded Recommendation Letter_AEM(2).docx.
