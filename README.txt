@@ -1,4 +1,4 @@
-EINT CHAN MYAE – UPDATED GITHUB PORTFOLIO
+EINT CHAN MYAE – GITHUB PORTFOLIO (UPDATED 2027)
 
 UPLOAD INSTRUCTIONS
 1. Extract this ZIP file.
@@ -11,6 +11,7 @@ UPLOAD INSTRUCTIONS
 IMPORTANT
 - Keep index.html and assets at the same root level.
 - Do not upload the outer folder as a nested folder.
-- The assets folder contains all project images, certificates, recommendation letter preview and the three MP4 demonstration videos.
-- Videos are embedded with HTML video controls and are shown inside the relevant project detail popup.
-- Project details are opened by clicking the View project details buttons. The page itself uses a vertical project list.
+- The assets folder contains all project images, certificates, the refreshed recommendation-letter preview, the full recommendation-letter PDF, and the project demonstration videos.
+- Project details open in pop-ups; demonstration videos remain available inside the relevant project pop-ups.
+- The More Project Experience section uses bullet points grouped by Republic Polytechnic and AEM Networks.
+- The recommendation preview is generated from the latest uploaded Recommendation Letter_AEM(2).docx.
