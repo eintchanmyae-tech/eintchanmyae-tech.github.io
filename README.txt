@@ -1,24 +1,18 @@
 EINT CHAN MYAE — ENGINEERING PORTFOLIO
-Updated FYP expandable experimental-work layout
+FYP layout update
 
-IMPORTANT: The ZIP does not automatically update the live GitHub Pages website.
-To publish the changes:
+Changes:
+- The TEOS wafer photo remains beside the main Hybrid Bonding FYP description.
+- The AFM Surface Characterisation and Surface Wettability Analysis cards have no photos.
+- Both experimental cards remain hidden until the main "View project details & experimental work" control is clicked.
+- Their individual links now read "View AFM results & analysis" and
+  "View contact angle results & analysis".
+- Existing project descriptions, tags, experimental bullet-point details,
+  other projects, and assets are retained.
+
+Publish:
 1. Extract this ZIP.
-2. Open the extracted folder.
-3. Select all website files and folders inside it (including index.html and assets).
-4. Upload them to the ROOT of your GitHub repository:
-   eintchanmyae-tech/eintchanmyae-tech.github.io
-5. Replace the existing files when GitHub asks.
-6. Commit the changes to the main branch.
-7. Wait a few minutes, then refresh https://eintchanmyae-tech.github.io/
-   with Ctrl + F5.
-
-FYP behaviour:
-- AFM Surface Characterisation and Surface Wettability Analysis are inside one
-  native collapsed details section.
-- Both are hidden on initial page load.
-- Clicking "View project details & experimental work" reveals both cards.
-- Clicking the same heading again collapses both cards.
-- Each card retains its own "View experimental bullet points" button.
-
-All existing images, descriptions and bullet-point detail content are retained.
+2. Upload all extracted website files and folders to the root of the GitHub
+   repository eintchanmyae-tech/eintchanmyae-tech.github.io.
+3. Replace the old files and commit to main.
+4. Wait for GitHub Pages to deploy, then refresh the website with Ctrl+F5.
